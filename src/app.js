@@ -1,12 +1,12 @@
 import express from 'express';
-import authRoutes from './Routes/authRoutes.js'
+import authRoutes from './Routes/authRoutes.js';
 import cookieParser from 'cookie-parser';
 
 const app = express();
-app.use(express.json());
-app.use('/api/auth',routes);
-app.use(cookieParser());
-res.cookie('token',token);
 
+app.use(express.json());
+app.use(cookieParser());
+
+app.use('/api/auth', authRoutes);
 
 export default app;
